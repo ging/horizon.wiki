@@ -14,14 +14,11 @@ Nos interesan los siguientes settings:
 ## Específicos del IdM
 Hay que añadir los siguientes settings en **openstack_dashboard/local/local_settings.py**
 
-***
 `OPENSTACK_KEYSTONE_ADMIN_CREDENTIALS = {`
     `'USERNAME': 'the_username',`
     `'PASSWORD': 'the_password',`
     `'TENANT': 'the_projectname',`
     `'DOMAIN': 'the_domainname',`
 `}`
-
 ***
-
 # Keystone
