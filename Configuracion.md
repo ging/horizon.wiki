@@ -5,10 +5,10 @@ Hay que añadir los siguientes settings
 ***
 
 `OPENSTACK_KEYSTONE_ADMIN_CREDENTIALS = {`
-    `'USERNAME': 'idm',`
-    `'PASSWORD': 'idm',`
-    `'TENANT': 'idm',`
-    `'DOMAIN': 'default',`
+    `'USERNAME': 'the_username',`
+    `'PASSWORD': 'the_password',`
+    `'TENANT': 'the_projectname',`
+    `'DOMAIN': 'the_domainname',`
 `}`
 
 ***
