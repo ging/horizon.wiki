@@ -1,4 +1,3 @@
-# Horizon
 ## Genéricos de horizon
 Si hemos seguido los pasos de [instalación](https://github.com/ging/horizon/wiki/Instalacion) tenemos un archivo de settings en **openstack_dashboard/local/local_settings.py**. Este archivo esta en el gitignore, son los detalles de configuración específicos para cada instalación de horizon.
 Nos interesan los siguientes settings:
@@ -20,5 +19,3 @@ Hay que añadir los siguientes settings en **openstack_dashboard/local/local_set
     `'TENANT': 'the_projectname',`
     `'DOMAIN': 'the_domainname',`
 `}`
-***
-# Keystone
