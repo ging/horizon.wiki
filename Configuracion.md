@@ -2,11 +2,14 @@
 ## Genericos de horizon
 Si hemos seguido los pasos de [instalación](https://github.com/ging/horizon/wiki/Instalacion) tenemos un archivo de settings en **openstack_dashboard/local/local_settings.py**. Este archivo esta en el gitignore, son los detalles de configuración específicos para cada instalación de horizon.
 Nos interesan los siguientes settings:
-    * `OPENSTACK_API_VERSIONS` Viene comentado por defecto pero nos interesa activarlo para usar el Identity API v3 de Keystone. Solo nos interesa el valor de identity Por ejemplo: `OPENSTACK_API_VERSIONS = {`
+* `OPENSTACK_API_VERSIONS` Viene comentado por defecto pero nos interesa activarlo para usar el Identity API v3 de Keystone. Solo nos interesa el valor de identity Por ejemplo: `OPENSTACK_API_VERSIONS = {`
    `"data_processing": 1.1,`
    `"identity": 3,`
    `"volume": 2`
 `}`
+* `EMAIL_BACKEND` **TODO**
+* `OPENSTACK_HOST = "IpdelKeystoneServer"`
+* `OPENSTACK_KEYSTONE_URL = "http://%s:5000/v3" % OPENSTACK_HOST`
 
 ## Específicos del IdM
 Hay que añadir los siguientes settings en **openstack_dashboard/local/local_settings.py**
