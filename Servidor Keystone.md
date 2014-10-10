@@ -22,3 +22,6 @@ El ejemplo de uso que viene en la web (`$ OS_SERVICE_TOKEN=ADMIN tools/with_venv
 `CONTROLLER_PUBLIC_ADDRESS=server_ip`  
 `CONTROLLER_ADMIN_ADDRESS=server_ip`  
 `CONTROLLER_INTERNAL_ADDRESS=server_ip`  
+
+# Extension OAUth2.0
+Ver la wiki del proyecto para más detalles acerca de la extensión y como activarla: https://github.com/ging/keystone/wiki/Home
