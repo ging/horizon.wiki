@@ -16,6 +16,6 @@ Hay que añadir los siguientes settings en **openstack_dashboard/local/local_set
 `OPENSTACK_KEYSTONE_ADMIN_CREDENTIALS = {`
     `'USERNAME': 'the_username',`
     `'PASSWORD': 'the_password',`
-    `'TENANT': 'the_projectname',`
+    `'PROJECT': 'the_projectname',`
     `'DOMAIN': 'the_domainname',`
 `}`
