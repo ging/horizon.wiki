@@ -16,3 +16,9 @@ Para que Keystone funcione bien no vale solo con instalarlo, tenemos que indicar
 # Desarrollo
 Por si se ha optado por instalar keystone a mano y no por apt aqui vienen agunas cosas interesantes
 http://docs.openstack.org/developer/keystone/developing.html
+Una de ellas es usar un script que trae para inicializar la bd con algunos usuarios y servicios, en tools/sample_data.sh 
+### OJO! 
+El ejemplo de uso que viene en la web (`$ OS_SERVICE_TOKEN=ADMIN tools/with_venv.sh tools/sample_data.sh`) te configura servicios por defecto con IP en localhost. Debemos pasarle las IP correctas, en nuestro caso con poner la IP del servidor en todas debería ser suficiente, ya que no usamos más que el **Keystone Identity Service**:
+`CONTROLLER_PUBLIC_ADDRESS=server_ip`
+`CONTROLLER_ADMIN_ADDRESS=server_ip`
+`CONTROLLER_INTERNAL_ADDRESS=server_ip`
