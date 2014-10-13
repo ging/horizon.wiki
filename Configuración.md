@@ -13,9 +13,11 @@ Nos interesan los siguientes settings:
 ## Específicos del IdM
 Hay que añadir los siguientes settings en **openstack_dashboard/local/local_settings.py**
 
-`OPENSTACK_KEYSTONE_ADMIN_CREDENTIALS = {`
-    `'USERNAME': 'the_username',`
-    `'PASSWORD': 'the_password',`
-    `'PROJECT': 'the_projectname',`
-    `'DOMAIN': 'the_domainname',`
-`}`
+`OPENSTACK_KEYSTONE_ADMIN_CREDENTIALS = {`  
+    `'USERNAME': 'the_username',`  
+    `'PASSWORD': 'the_password',`  
+    `'PROJECT': 'the_projectname',`  
+    `'DOMAIN': 'the_domainname',`  
+`}`  
+`RESET_PASSWORD_DAYS = 1`  
+`ACCOUNT_ACTIVATION_DAYS = 1`  
