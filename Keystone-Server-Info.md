@@ -1,4 +1,5 @@
-Pasos para instalarse un Keystone genérico para hacer pruebas, ya sea en local como en una máquina aparte. **Para información acerca de OAuth2.0 y otras modificaciones nuestas al Keystone ir a la wiki del repo**: https://github.com/ging/keystone/wiki/Home
+This section covers some basics about the Keystone Server that affect the IDM and/or are useful for developing and testing.  
+**For specific information about our custom extensions like the OAuth2.0 extension please check:** https://github.com/ging/keystone/wiki/Home
 
 ## Instalación
 Para tener un entorno de desarrollo Keystone:
