@@ -1,4 +1,4 @@
 * [[Installation]]
 * [[Configuration]]
-* [[Keystone Server details]]
+* [[Keystone Server Info]]
 * [[Keystone Client notes]]
