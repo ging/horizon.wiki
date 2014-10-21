@@ -1,4 +1,4 @@
-NOTE: If this is your first time installing the IDM it is recomended that you first go through the documentation and the steps of installing a bare OpenStack Dashboard (Horizon) so you familiarize yourself with it. 
+**NOTE:** If this is your first time installing the IDM it is recomended that you first go through the documentation and the steps of installing a bare [OpenStack Dashboard (Horizon)](http://docs.openstack.org/developer/horizon/) so you familiarize yourself with it. 
 
 ## Installation steps
 The process of installing the IDM is very similiar to the one of a simple Horizon. We cover the basic steps here but for further reference or more advance coverage please head to the official documentation: http://docs.openstack.org/developer/horizon/quickstart.html  
