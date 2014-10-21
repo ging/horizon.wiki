@@ -2,3 +2,4 @@
 * [[Configuration]]
 * [[Keystone Server Info]]
 * [[Keystone Client notes]]
+* [[Extra dependencies]]
