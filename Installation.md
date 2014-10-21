@@ -13,9 +13,3 @@ This will create a python virtual environment with all the libraries needed. Che
 `> cp openstack_dashboard/local/local_settings.py.example openstack_dashboard/local/local_settings.py`  
 * If everything went fine now you can head to the [[Configuration]] page and follow the next steps.
 
-
-Para poder guardar imágenes en el servidor es necesario instalar la dependencia de Pillow en nuestro entorno. Para ello habrá que realizar el siguiente comando:
-
-_pip install Pillow_
-
-Además hay que incluir en la lista de requisitos (/horizon/requirements.txt) la versión de Pillow que se ha instalado.
