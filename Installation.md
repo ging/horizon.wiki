@@ -9,6 +9,8 @@ This will create a python virtual environment with all the libraries needed. Che
 `> git clone https://github.com/ging/horizon.git`  
 `> cd horizon`  
 `> sudo python tools/install_venv.py `  
+* Create the basic configuration file  
+`> cp openstack_dashboard/local/local_settings.py.example openstack_dashboard/local/local_settings.py`  
 * If everything went fine now you can head to the [[Configuration]] page and follow the next steps.
 
 
