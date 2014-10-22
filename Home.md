@@ -7,4 +7,3 @@ Wellcome to the FIWARE Lab Identity Manager wiki. This wiki covers the new imple
  * [[Configuration guide]]
  * [[Keystone Server installation and notes]]
  * [[Keystone Client notes]]
-* [[Extra dependencies]]
