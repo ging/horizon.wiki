@@ -3,8 +3,8 @@ Wellcome to the FIWARE Lab Identity Manager wiki. This wiki covers the new imple
 * Usage guides
  * [Using the FI-LAB instance (OAuth2)](https://github.com/ging/horizon/wiki/Using-the-FI-LAB-instance)
 * Instalation and configuration
-* *[[Installation guide]]
-* *[[Configuration guide]]
-* *[[Keystone Server installation and notes]]
-* *[[Keystone Client notes]]
+ * [[Installation guide]]
+ * [[Configuration guide]]
+ * [[Keystone Server installation and notes]]
+ * [[Keystone Client notes]]
 * [[Extra dependencies]]
