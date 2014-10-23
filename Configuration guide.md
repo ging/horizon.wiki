@@ -10,9 +10,13 @@ At **openstack_dashboard/local/local_settings.py**
    `"identity": 3,`
    `"volume": 2`
 `}`
-* `EMAIL_BACKEND` **TODO**
 * `OPENSTACK_HOST = "Keystone server IP address"`
 * `OPENSTACK_KEYSTONE_URL = "http://%s:5000/v3" % OPENSTACK_HOST`
+* Configure these for your outgoing email host
+ * `EMAIL_HOST = 'smtp.my-company.com'`
+ * `EMAIL_PORT = 25`
+ * `EMAIL_HOST_USER = 'djangomail'`
+ * `EMAIL_HOST_PASSWORD = 'top-secret!'`
 
 ## IDM-speficic settings
 ### Local_settings
