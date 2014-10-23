@@ -31,7 +31,8 @@ At **openstack_dashboard/local/local_settings.py**
 * User registration settings **DEPRECATED: moving this part to the keystone backend**
  * `RESET_PASSWORD_DAYS = 1`  
  * `ACCOUNT_ACTIVATION_DAYS = 1`  
-### Django settings.py
+
+### Django settings.py  
 At openstack_dashboard/settings.py
 * Añadir 'fiware_auth' a las apps de Django. **DEPRECATED: Hasta que se mueva el registro de usuarios del Django al Keystone**  
 `INSTALLED_APPS = [`
