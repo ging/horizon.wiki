@@ -5,10 +5,10 @@ Horizon is a complex project and comes with lots of settings and several setting
 ### Local_settings
 At **openstack_dashboard/local/local_settings.py**
 * `OPENSTACK_API_VERSIONS` Commented out by default we need to activate it to use the Identity API v3 in our Keystone. Only matters to us the identity value. For example:  
-`OPENSTACK_API_VERSIONS = {`
-   `"data_processing": 1.1,`
-   `"identity": 3,`
-   `"volume": 2`
+`OPENSTACK_API_VERSIONS = {`  
+   `"data_processing": 1.1,`  
+   `"identity": 3,`  
+   `"volume": 2`  
 `}`
 * `OPENSTACK_HOST = "Keystone server IP address"`
 * `OPENSTACK_KEYSTONE_URL = "http://%s:5000/v3" % OPENSTACK_HOST`
