@@ -21,21 +21,19 @@ At **openstack_dashboard/local/local_settings.py**
 ## IDM-speficic settings
 ### Local_settings
 At **openstack_dashboard/local/local_settings.py**
-TODO: It is intended to add this settings to the example/default settings for convenience, for now just paste them in the file. 
+* Keystone Account for the IDM to perform tasks like user registration
 `OPENSTACK_KEYSTONE_ADMIN_CREDENTIALS = {`  
     `'USERNAME': 'the_username',`  
     `'PASSWORD': 'the_password',`  
     `'PROJECT': 'the_projectname',`  
     `'DOMAIN': 'the_domainname',`  
-`}`  
-`RESET_PASSWORD_DAYS = 1`  
-`ACCOUNT_ACTIVATION_DAYS = 1`  
+`}`
+* User registration settings **DEPRECATED: moving this part to the keystone backend**
+ * `RESET_PASSWORD_DAYS = 1`  
+ * `ACCOUNT_ACTIVATION_DAYS = 1`  
 ### Django settings.py
 At openstack_dashboard/settings.py
-TODO
-***
-### obsoleto
-Hasta que se mueva el registro de usuarios del Django al Keystone debemos añadir **'fiware_auth'** a las apps de Django. En **openstack_dashboard/settings.py**:  
+* Añadir 'fiware_auth' a las apps de Django. **DEPRECATED: Hasta que se mueva el registro de usuarios del Django al Keystone**  
 `INSTALLED_APPS = [`
     ...
     `'fiware_auth',`
