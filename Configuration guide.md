@@ -35,7 +35,7 @@ At **openstack_dashboard/local/local_settings.py**
 * reCAPTCHA
  * `RECAPTCHA_PUBLIC_KEY = '6LcgXvwSAAHJKES48096Gr2KKc6cjWlVWtIcDAfa'`  
  * `RECAPTCHA_PRIVATE_KEY = '6LcgXvwSAAHJKFmlOhj1bsGzT8P6vmPpVq5KYjkA'`
- * `RECAPTCHA_USE_SSL = False` 
+ * `RECAPTCHA_USE_SSL = False`  
 Get your keys at: https://www.google.com/recaptcha/admin#createsite
 More documentatio at: https://github.com/praekelt/django-recaptcha
 
