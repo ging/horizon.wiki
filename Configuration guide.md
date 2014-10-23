@@ -9,7 +9,7 @@ At **openstack_dashboard/local/local_settings.py**
    `"data_processing": 1.1,`
    `"identity": 3,`
    `"volume": 2`
-`}`  
+`}`
 * `OPENSTACK_HOST = "Keystone server IP address"`
 * `OPENSTACK_KEYSTONE_URL = "http://%s:5000/v3" % OPENSTACK_HOST`
 * Configure these for your outgoing email host
