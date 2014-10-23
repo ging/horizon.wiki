@@ -31,6 +31,14 @@ At **openstack_dashboard/local/local_settings.py**
 * User registration settings **DEPRECATED: moving this part to the keystone backend**
  * `RESET_PASSWORD_DAYS = 1`  
  * `ACCOUNT_ACTIVATION_DAYS = 1`  
+ * `EMAIL_LIST_TYPE` allows for email domain filtering on user registration. Set to 'whitelist', 'blacklist' or comment it out for no filtering
+* reCAPTCHA
+ * `RECAPTCHA_PUBLIC_KEY = '6LcgXvwSAAHJKES48096Gr2KKc6cjWlVWtIcDAfa'`  
+ * `RECAPTCHA_PRIVATE_KEY = '6LcgXvwSAAHJKFmlOhj1bsGzT8P6vmPpVq5KYjkA'`
+ * `RECAPTCHA_USE_SSL = False` 
+Get your keys at: https://www.google.com/recaptcha/admin#createsite
+More documentatio at: https://github.com/praekelt/django-recaptcha
+
 
 ### Django settings.py  
 At openstack_dashboard/settings.py
