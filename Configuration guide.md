@@ -9,7 +9,7 @@ At **openstack_dashboard/local/local_settings.py**
    `"data_processing": 1.1,`
    `"identity": 3,`
    `"volume": 2`
-`}`
+`}`  
 * `OPENSTACK_HOST = "Keystone server IP address"`
 * `OPENSTACK_KEYSTONE_URL = "http://%s:5000/v3" % OPENSTACK_HOST`
 * Configure these for your outgoing email host
@@ -27,11 +27,13 @@ At **openstack_dashboard/local/local_settings.py**
     `'PASSWORD': 'the_password',`  
     `'PROJECT': 'the_projectname',`  
     `'DOMAIN': 'the_domainname',`  
-`}`
+`}`  
+
 * User registration settings **DEPRECATED: moving this part to the keystone backend**
  * `RESET_PASSWORD_DAYS = 1`  
  * `ACCOUNT_ACTIVATION_DAYS = 1`  
- * `EMAIL_LIST_TYPE` allows for email domain filtering on user registration. Set to 'whitelist', 'blacklist' or comment it out for no filtering
+ * `EMAIL_LIST_TYPE` allows for email domain filtering on user registration. Set to 'whitelist', 'blacklist' or comment it out for no filtering  
+
 * reCAPTCHA
  * `RECAPTCHA_PUBLIC_KEY = '6LcgXvwSAAHJKES48096Gr2KKc6cjWlVWtIcDAfa'`  
  * `RECAPTCHA_PRIVATE_KEY = '6LcgXvwSAAHJKFmlOhj1bsGzT8P6vmPpVq5KYjkA'`
