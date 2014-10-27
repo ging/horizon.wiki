@@ -5,11 +5,11 @@ The process of installing the IDM is very similiar to the one of a simple Horizo
 * Install the prerequisites:  
 `> sudo apt-get install git python-dev python-virtualenv libssl-dev libffi-dev` 
 * Download the code and install dependencies: 
-This will create a python virtual environment with all the libraries needed. Check requirements.txt if you want more details.
+This will create a python virtual environment with all the libraries needed. Check requirements.txt if you want more details.  
 `> git clone https://github.com/ging/horizon.git`  
 `> cd horizon`  
 `> sudo python tools/install_venv.py `  
 * Create the basic configuration file  
 `> cp openstack_dashboard/local/local_settings.py.example openstack_dashboard/local/local_settings.py`  
-* If everything went fine now you can head to the [[Configuration]] page and follow the next steps.
+* If everything went fine now you can head to the [[Configuration guide]] page and follow the next steps.
 
