@@ -5,7 +5,7 @@ The process of installing the IDM is very similiar to the one of a simple Horizo
 This instalation steps are tested for Ubuntu 14. The IDM has also been succesfully installed in a Mac OS --- .
 * Install the prerequisites:  
 `> sudo apt-get install git python-dev python-virtualenv libssl-dev libffi-dev libjpeg8-dev`   
-NOTE: libjpeg8-dev is added as a requirement for [Pillow](https://pillow.readthedocs.org/index.html). Currently we use Pillow 2.6.1 but the jpeg library version or dependencies might change for future versions, please check https://pillow.readthedocs.org/installation.html#external-libraries  
+_NOTE: libjpeg8-dev is added as a requirement for [Pillow](https://pillow.readthedocs.org/index.html). Currently we use Pillow 2.6.1 but the jpeg library version or dependencies might change for future versions, please check https://pillow.readthedocs.org/installation.html#external-libraries_  
 * Download the code and install dependencies: 
 This will create a python virtual environment with all the libraries needed. Check requirements.txt if you want more details.  
 `> git clone https://github.com/ging/horizon.git`  
