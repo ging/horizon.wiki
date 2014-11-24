@@ -3,6 +3,7 @@
 ## Installation steps
 The process of installing the IDM is very similiar to the one of a simple Horizon. We cover the basic steps here but for further reference or more advance coverage please head to the official documentation: http://docs.openstack.org/developer/horizon/quickstart.html  
 This instalation steps are tested for Ubuntu 14. The IDM has also been succesfully installed in a Mac OS --- .
+** IMPORTANT NOTE:** To be able to log into the IdM you will need a working Keystone backend. If you also want to use it's features you will need our custom Keystone distribution. You can find how to install it the [project wiki](https://github.com/ging/keystone/wiki)  
 * Install the prerequisites:  
 `> sudo apt-get install git python-dev python-virtualenv libssl-dev libffi-dev libjpeg8-dev`   
 _NOTE: libjpeg8-dev is added as a requirement for [Pillow](https://pillow.readthedocs.org/index.html). Currently we use Pillow 2.6.1 but the jpeg library version or dependencies might change for future versions, please check https://pillow.readthedocs.org/installation.html#external-libraries_  
