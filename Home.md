@@ -5,6 +5,7 @@ Wellcome to the FIWARE Lab Identity Manager wiki. This wiki covers the new imple
 * Instalation and configuration
  * [[Installation guide]]
  * [[Configuration guide]]
+ * [[Running a develop/testing server]]
  * [Keystone Server backend guide](https://github.com/ging/keystone/wiki/) (redirects to parallel project ging/keystone)
 * Further topics for developpers
  * [[Keystone Client notes]]
