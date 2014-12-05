@@ -2,7 +2,7 @@
 
 ## Installation steps
 The process of installing the IDM is very similiar to the one of a simple Horizon. We cover the basic steps here but for further reference or more advance coverage please head to the official documentation: http://docs.openstack.org/developer/horizon/quickstart.html  
-This instalation steps are tested for Ubuntu 14. The IDM has also been succesfully installed in a Mac OS --- .  
+This instalation steps are tested for Ubuntu 14. The IDM has also been succesfully installed in a Mac OS 10.8 .  
 
 **IMPORTANT NOTE:** To be able to log into the IdM you will need a working Keystone backend. If you also want to use it's features you will need our custom Keystone distribution. You can find how to install it the [project wiki](https://github.com/ging/keystone/wiki)  
 
