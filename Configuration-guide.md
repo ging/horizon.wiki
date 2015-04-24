@@ -41,4 +41,7 @@ More documentation at: https://github.com/praekelt/django-recaptcha
 
 
 ### Django settings.py  
-At openstack_dashboard/settings.py
+At **openstack_dashboard/settings.py**
+
+We added some django apps, middleware, etc. You can check the file for reference but there is no configuration to be done there.
+
