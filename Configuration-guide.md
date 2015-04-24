@@ -1,7 +1,7 @@
-When configuring the IDM there are two different kinds of settings you will find. Firstly, there are the basic Horizon settings, the ones inherited from the original OpenStack Dashboard. Secondly, we have the new ones defined for our implementation.
+When configuring the IdM there are two different kinds of settings you will find. Firstly, there are the basic Horizon settings, the ones inherited from the original OpenStack Dashboard. Secondly, we have the new ones defined for our implementation.
 
 ## Horizon settings
-Horizon is a complex project and comes with lots of settings and several settings files. Some of them require configuration for the IDM to work, others are fine with the default values and a lot others are unused. In this section we are going to cover the ones we need to set, for further reference please take a look at the official documentation at http://docs.openstack.org/developer/horizon/topics/settings.html  
+Horizon is a complex project and comes with lots of settings and several settings files. Some of them require configuration for the IdM to work, others are fine with the default values and a lot others are unused. In this section we are going to cover the ones we need to set, for further reference please take a look at the official documentation at http://docs.openstack.org/developer/horizon/topics/settings.html  
 ### Local_settings
 At **openstack_dashboard/local/local_settings.py**
 * `OPENSTACK_API_VERSIONS` Commented out by default we need to activate it to use the Identity API v3 in our Keystone. Only matters to us the identity value. For example:  
@@ -18,10 +18,10 @@ At **openstack_dashboard/local/local_settings.py**
  * `EMAIL_HOST_USER = 'djangomail'`
  * `EMAIL_HOST_PASSWORD = 'top-secret!'`
 
-## IDM-speficic settings
+## IdM-speficic settings
 ### Local_settings
 At **openstack_dashboard/local/local_settings.py**
-* Keystone Account for the IDM to perform tasks like user registration
+* Keystone Account for the IdM to perform tasks like user registration
 `OPENSTACK_KEYSTONE_ADMIN_CREDENTIALS = {`  
     `'USERNAME': 'the_username',`  
     `'PASSWORD': 'the_password',`  
