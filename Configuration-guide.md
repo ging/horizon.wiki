@@ -39,9 +39,17 @@ At **openstack_dashboard/local/local_settings.py**
 Get your keys at: https://www.google.com/recaptcha/admin#createsite  
 More documentation at: https://github.com/praekelt/django-recaptcha  
 
+* FIWARE Applications and Roles. These settings map to applications used in the FIWARE-Lab environment and are needed for automated tasks, for example granting the **Purchaser** role in the **Store** to any created organization. Depending on your use case you might need or want to modify them but normal installations in a _fiware-like _ environment wont need to change anything. Keep in mind that if your use case differs too much you might need to change the code to prevent some of this operations.
+ * `FIWARE_PURCHASER_ROLE = 'purchaser'`  
+ * `FIWARE_PROVIDER_ROLE = 'provider'`  
+ * `FIWARE_IDM_ADMIN_APP = 'idm'`  
+ * `FIWARE_CLOUD_APP = 'Cloud'`  
+ * `FIWARE_DEFAULT_CLOUD_ROLE = 'Member'`  
+ * `FIWARE_DEFAULT_APPS = [`  
+     `'Store',`  
+   `]`  
 
 ### Django settings.py  
 At **openstack_dashboard/settings.py**
 
 We added some django apps, middleware, etc. You can check the file for reference but there is no configuration to be done there.
-
