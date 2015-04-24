@@ -13,9 +13,6 @@ _NOTE: libjpeg8-dev is added as a requirement for [Pillow](https://pillow.readth
 This will create a python virtual environment with all the libraries needed. Check requirements.txt if you want more details.  
 `> git clone https://github.com/ging/horizon.git`  
 `> cd horizon`  
-init the sudmodule (the modified [keystoneclient](https://github.com/ging/python-keystoneclient))   
-`> git submodule init`  
-`> git submodule update`  
 install the venv  
 `> sudo python tools/install_venv.py `  
 * Create the basic configuration file  
