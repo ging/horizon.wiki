@@ -1,4 +1,4 @@
-When configuring the IdM there are two different kinds of settings you will find. Firstly, there are the basic Horizon settings, the ones inherited from the original OpenStack Dashboard. Secondly, we have the new ones defined for our implementation.
+When configuring the IdM there are two different kinds of settings you will find. Firstly, there are the basic Horizon settings (the ones inherited from the original OpenStack Dashboard). Secondly, we have the new ones defined for our implementation.
 
 ## Horizon settings
 Horizon is a complex project and comes with lots of settings and several settings files. Some of them require configuration for the IdM to work, others are fine with the default values and a lot others are unused. In this section we are going to cover the ones we need to set, for further reference please take a look at the official documentation at http://docs.openstack.org/developer/horizon/topics/settings.html  
