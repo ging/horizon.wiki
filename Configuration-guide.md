@@ -49,6 +49,17 @@ More documentation at: https://github.com/praekelt/django-recaptcha
      `'Store',`  
    `]`  
 
+* Keystone roles. These settings map to normal keystone roles that are used by the IdM. As with the FIWARE Application and Roles settings, they depend on your use case.
+ * `KEYSTONE_OWNER_ROLE = 'owner'`  
+ * `KEYSTONE_TRIAL_ROLE = 'trial'`  
+ * `KEYSTONE_BASIC_ROLE = 'basic'`  
+ * `KEYSTONE_COMMUNITY_ROLE = 'community'`  
+ * `MAX_TRIAL_USERS = 100`  
+ * `OPENSTACK_KEYSTONE_ADMIN_ROLES = [`  
+     `KEYSTONE_OWNER_ROLE,`  
+     `'admin',`  
+   `]`  
+
 ### Django settings.py  
 At **openstack_dashboard/settings.py**
 
