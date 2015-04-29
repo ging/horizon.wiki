@@ -1,3 +1,8 @@
+### NOTE:  
+If you are planning to use this Horizon as the front-end for FIWARE Identity Manager in combination with its [Keystone back-end](https://github.com/ging/keystone/wiki) take a look at this other project for automatic installation, configuration and sample data utilities https://github.com/ging/idm_deployment
+
+***
+
 When configuring the IdM there are two different kinds of settings you will find. Firstly, there are the basic Horizon settings (the ones inherited from the original OpenStack Dashboard). Secondly, we have the new ones defined for our implementation.
 
 ## Horizon settings
