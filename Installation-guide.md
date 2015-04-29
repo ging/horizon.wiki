@@ -1,4 +1,9 @@
-**NOTE:** If this is your first time installing the IdM it is recomended that you first go through the documentation and the steps of installing a bare [OpenStack Dashboard (Horizon)](http://docs.openstack.org/developer/horizon/) so you familiarize yourself with it. 
+### NOTE:  
+If you are planning to use this Horizon as the front-end for FIWARE Identity Manager in combination with its [Keystone back-end](https://github.com/ging/keystone/wiki) take a look at this other project for automatic installation, configuration and sample data utilities https://github.com/ging/idm_deployment
+
+***
+
+If this is your first time installing the IdM it is recomended that you first go through the documentation and the steps of installing a bare [OpenStack Dashboard (Horizon)](http://docs.openstack.org/developer/horizon/) so you familiarize yourself with it. 
 
 ## Installation steps
 The process of installing the IdM is very similiar to the one of a simple Horizon. We cover the basic steps here but for further reference or more advance coverage please head to the official documentation: http://docs.openstack.org/developer/horizon/quickstart.html  
