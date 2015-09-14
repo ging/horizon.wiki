@@ -1,3 +1,5 @@
+### DEPRECATED - Important: This wiki documentation is deprecated. Please use the documentation included in the [main README of this project](https://github.com/ging/fiware-idm/blob/master/README.md)
+
 There is already a deployed instance of the FI-LAB IdM available at https://account.lab.fi-ware.org/
 
 ## Register your user account
