@@ -1,3 +1,5 @@
+### DEPRECATED - Important: This wiki documentation is deprecated. Please use the documentation included in the [main README of this project](https://github.com/ging/fiware-idm/blob/master/README.md)
+
 If you want to run a simple server to try out and check the IdM installation or for developping purposes you can use Django's development server that comes with the IdM installation:  
 `> sudo tools/with_venv.sh python manage.py runserver`  
 or explicitly:
