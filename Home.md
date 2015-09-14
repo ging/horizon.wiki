@@ -1,3 +1,5 @@
+### DEPRECATED - Important: This wiki documentation is deprecated. Please use the documentation included in the [main README of this project](https://github.com/ging/fiware-idm/blob/master/README.md)
+
 Welcome to the FIWARE Lab Identity Manager wiki. This wiki covers the new implementation of the FI-WARE Identity Manager GEi (IdM), for documentation about the old one, please head to https://github.com/ging/fi-ware-idm/wiki.
 
 * Instalation and configuration
